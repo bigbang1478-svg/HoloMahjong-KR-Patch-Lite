@@ -1,0 +1,1 @@
+# HoloMahjong-KR-Patch-Lite
